@@ -1,0 +1,4 @@
+This action is added to the ZEN context menu appearing when right-clicking a unit. It centers the zeus camera on the unit selected and keeps it there until unit is deselected. The "wasd" keys and scroll-wheel can be used to move the camera relative to the unit. The camera will ensure the unit is always in center, but it will not follow at set distance. So if the unit is moving use "wasd" to keep the camera zoomed close to it.   
+It can help in cases where you need to ensure you keep a moving unit within the zeus-view while finding a module or another setting to apply to said unit.  
+**OBS: Sometimes deselecting the unit isn't enough to get normal zeus camera controls back. In that case select a unit again and deselect. Can also be done through the lefthand menu**   
+![image](https://user-images.githubusercontent.com/7889925/113602114-80edad00-9642-11eb-8fcc-6425d1af258a.png)
