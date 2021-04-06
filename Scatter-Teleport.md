@@ -1,7 +1,7 @@
 A teleport function that teleports selected groups/sides/players to the selected position but in a pattern with a configurable distance between each unit and the possibility to set the height over terrain. This is useful for mass-teleport units into the air for "parachute insertion" while ensuring a safe distance between each unit and no collision happens. It includes the option to teleport vehicles as well.   
 
 Current patterns added for teleport:
-* Line 
+* Line (Direction is selectable between 8 compass directions)
 * Outward Spiral
 
 If teleporting vehicles the crew gets teleported together with it.   
