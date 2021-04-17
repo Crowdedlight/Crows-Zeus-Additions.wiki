@@ -1,7 +1,5 @@
 When using the Zeus Enhanced "copy loadout" context menu, you get a new option when right-clicking a vehicle or box and under "inventory" you can select "paste loadout" which will paste that units loadout into the inventory if there is enough space. It will not clear the existing inventory and it won't tell you if there is enough space. When space is used up the remaining items will just not be added. 
 
-**NOT RELEASED YET**
-
 **NOTE: weapons will be put in with the attachments, however vest/uniform/backpack will be empty and their contents will be put in the inventory of the box. This is due to limitations to adding stuff directly to uniform/vest when not worn by a unit.**
 
 Use Zeus Enhanced copy loadout function:   
