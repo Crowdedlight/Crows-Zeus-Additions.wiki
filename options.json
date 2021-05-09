@@ -9,7 +9,24 @@
     "order": [
       "Home.md",
       "Functions.md",
-      "ACE Functions.md"
+      "Functions:-Scatter-Teleport.md",
+      "Functions:-Teleport-To-Squadmember.md",
+      "Functions:-Unit-Loadout-Viewer.md",
+      "Functions:-Paste-Loadout-Into-Inventory.md",
+      "Functions:-Remove-&-Restore-Trees.md",
+      "Functions:-Set-Colour.md",
+      "Functions:-Set-Numberplate.md",
+      "Functions:-Follow-Unit-Camera.md",
+      "Functions:-Delete-All-Dead-Bodies.md",
+      "Functions:-Animal-Follower.md",
+      "ACE-Functions.md",
+      "ACE-Functions:-Capture-Player.md",
+      "ACE-Functions:-Radius-heal.md",
+      "ACE-Functions:-Spawn-Arsenal.md",
+      "ACE-Functions:Mass-Surrender-&-Captive-Toggle.md",
+      "ACE-Functions:-Mass-Unconscious.md",
+      "ACE-Functions:-Set-Rearm-Vehicle.md",
+      "ACE-Functions:-Inflict-ACE-Damage-Module.md"
     ]
   },
   "separator": ":-",
