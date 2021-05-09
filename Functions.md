@@ -1,0 +1,1 @@
+Functions that does not require ACE and can be used without having ACE loaded.
