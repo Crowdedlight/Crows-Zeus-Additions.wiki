@@ -1,7 +1,5 @@
 Gives the option of rightclicking and selecting radius heal, which heals all units within a radius. Useful for Zeus if a squad gets ARMAed and they can instant heal all in the area, instead of having to manually heal. 
 
-**Not released yet**
-
 **Quick applying with preset distances**  
 ![20210509022624_1](https://user-images.githubusercontent.com/7889925/117566949-e1489200-b0b9-11eb-9ae8-6954f040f303.jpg)
 
