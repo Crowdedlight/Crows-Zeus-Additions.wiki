@@ -1,0 +1,1 @@
+Set the built in radio in the vehicle to specific side. Helpful if players are side-swapped compared to the vehicles and can thus not use the vehicle radios by default. 
